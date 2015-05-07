@@ -27,17 +27,17 @@ We need to download a number of pre-compiled python packages.
 
 Download the following whl files:
 
-From http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy download numpy‑1.9.2+mkl‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy download numpy‑1.9.2+mkl‑cp27‑none‑win32.whl
 
-From http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy download scipy‑0.15.1‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy download scipy‑0.15.1‑cp27‑none‑win32.whl
 
-From http://www.lfd.uci.edu/~gohlke/pythonlibs/#netcdf4 download netCDF4‑1.1.7‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#netcdf4 download netCDF4‑1.1.7‑cp27‑none‑win32.whl
 
-From http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib download matplotlib‑1.4.3‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib download matplotlib‑1.4.3‑cp27‑none‑win32.whl
 
-From http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal download GDAL‑1.11.2‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal download GDAL‑1.11.2‑cp27‑none‑win32.whl
 
-From http://www.lfd.uci.edu/~gohlke/pythonlibs/#nose download nose‑1.3.4‑py2‑none‑any.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#nose download nose‑1.3.4‑py2‑none‑any.whl
 
 From the directory where you have downloaded the whl files. At the ``cmd`` line::
 
@@ -112,9 +112,9 @@ i.e. from a new cmd line run the command::
 Build and Install ANUGA
 --------------------------
 
-You should now have an anuga_core directory.
+You should now have an ``anuga_core`` directory.
 
-Now go to the directory anuga_core and build and install anuga.
+Now go to the directory ``anuga_core`` and build and install anuga.
 Change to the ``anuga_core`` directory and run::
 
 	python setup.py install
@@ -124,7 +124,7 @@ Hopefully no errors.
 Run Unit tests
 ---------------
 
-From the anuga_core directory run the unit tests via::
+From the ``anuga_core`` directory run the unit tests via::
 
 	python runtests.py
 
