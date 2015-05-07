@@ -32,7 +32,9 @@ At this stage you can decide whether you want Parallel support or not. We suppor
 If you setup the environment variable  ANUGA_PARALLEL via::
 
         export ANUGA_PARALLEL="mpich2"
+
 or::
+
 	export ANUGA_PARALLEL="openmpi"
 
 then the install script will load the  mpich2 or openmpi libraries and binaries respectively.
