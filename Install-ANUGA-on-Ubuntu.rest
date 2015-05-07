@@ -1,15 +1,13 @@
 The current development version of anuga now resides on github at `anuga_core <https://github.com/GeoscienceAustralia/anuga_core/>`_
 
-We use ``git`` to install anuga
-
-Use apt-get to install git via::
-
-	sudo apt-get install git
-
 Install anuga
 -------------------
 
-Now from your home directory, use git to download the anuga source via::
+Use ``apt-get`` to install ``git`` via::
+
+	sudo apt-get install git
+
+Now from your home directory, use ``git`` to download the anuga source via::
 
 	git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
@@ -19,9 +17,10 @@ We need to install a fairly large number of packages, but we have a script
 Parallel Support
 ~~~~~~~~~~~~~~~~
 
-At this stage you can decide whether you want Parallel support or not. We support two versions of MPI, mpich2 and openmpi
+At this stage you can decide whether you want Parallel support or not. 
+We support two versions of MPI, ``mpich2`` and ``openmpi``
 
-If you setup the environment variable  ANUGA_PARALLEL via::
+If you setup the environment variable  ``ANUGA_PARALLEL`` via::
 
         export ANUGA_PARALLEL="mpich2"
 
@@ -29,7 +28,7 @@ or::
 
 	export ANUGA_PARALLEL="openmpi"
 
-then the install script will load the  mpich2 or openmpi libraries and binaries respectively.
+then the install script will load the  ``mpich2`` or ``openmpi`` libraries and binaries respectively.
 
 Running the installation script
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
