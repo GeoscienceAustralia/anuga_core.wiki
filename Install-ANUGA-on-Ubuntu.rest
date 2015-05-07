@@ -31,7 +31,7 @@ then the install script will load the  ``mpich2`` or ``openmpi`` libraries and b
 Running the installation script
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Change into the newly downloaded anuga_core directory and run the installation script 
+Change into the newly downloaded ``anuga_core`` directory and run the installation script 
 (this will take 5 to 10 minutes depending on your network connection)::
 
 	cd anuga_core
@@ -53,18 +53,18 @@ number of failures as this is a work in progress.
 What Next
 ---------
 
-Have a look at the examples in the directory anuga_core/examples and the user_manual 
-in the anuga_core/doc directory to see how to use anuga.
+Have a look at the examples in the directory ``anuga_core/examples`` and the user_manual 
+in the ``anuga_core/doc`` directory to see how to use anuga.
 
 Updating
 --------
 
 From time to time you should update your version of anuga. This is fairly easy. 
-From your anuga_core directory update the anuga code via the git command::
+From your ``anuga_core`` directory update the anuga code via the ``git`` command::
 
 	git pull
 
-Then again from the anuga_core directory build and install the code 
+Then again from the ``anuga_core`` directory build and install the code 
 and check the unit tests via::
 
 	python setup.py build
