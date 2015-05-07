@@ -1,10 +1,6 @@
 The current development version of anuga now resides on github at `anuga_core <https://github.com/GeoscienceAustralia/anuga_core/>`_
 
-
-Install git
------------------
-
-We use git to install anuga (subversion can still be used)
+We use ``git`` to install anuga
 
 Use apt-get to install git via::
 
