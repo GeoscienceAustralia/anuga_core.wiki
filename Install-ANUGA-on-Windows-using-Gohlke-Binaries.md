@@ -53,10 +53,11 @@ From the directory where you have downloaded the whl files. At the ``cmd`` line:
 
 We need a gcc compiler with openmp support to install ``anuga``. 
 
-We suggest that you download and install the version of MinGW provided by [[TDM-GCC|http://tdm-gcc.tdragon.net/ TDM-GCC]]
-Mark the ``openmp`` and ``gfortran`` options in the "Choose Components" part of the installation. 
+We suggest that you download and install the version of MinGW provided by [[TDM-GCC|http://tdm-gcc.tdragon.net/]]. Be sure to mark the ``openmp`` and ``gfortran`` options in the "Choose Components" part of the TDM-GCC installation. 
 
-We need to force the ``python`` installation scripts to use this compiler. 
+### Setup distutils
+
+We need to force the ``python`` installation scripts to use the TDM-GCC compiler. 
 Add a configuration file named ``pydistutils.cfg`` to your home 
 directory ``C:\Users\yourName`` with the contents::
 
