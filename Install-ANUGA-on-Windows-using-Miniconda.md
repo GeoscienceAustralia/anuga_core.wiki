@@ -1,5 +1,4 @@
-Introduction
-============
+# Introduction
 
 ``anuga`` is developed on Linux (Ubuntu) and hence the installation on Linux (Ubuntu) 
 is more streamlined. But it is possible to install on windows. 
@@ -8,8 +7,8 @@ then download the ``anuga`` source and then compile and test.
 The most time consuming part of the process is getting the ``python`` environment setup. 
 
 
-Python
--------
+## Python
+
 
 We use ``python`` as our programming environment together with a number 
 of standard python packages such as ``numpy, scipy, matplotlib, netcdf4``.  
@@ -22,8 +21,8 @@ This page describes how to use ``miniconda`` as it allows you to
 only install the packages that are needed (so is a bit quicker). 
 
 
-Miniconda
----------
+## Miniconda
+
 
 Download and run the `Miniconda <http://conda.pydata.org/miniconda.html>`_ installer.
 
@@ -34,8 +33,8 @@ At the moment ``anuga`` has memory problems with ``win64``
 so avoid that for the time being. 
 You are most welcome to help track down the problems and provide a bug fix :-).
 
-Anuga python package dependencies
----------------------------------
+### Anuga python package dependencies
+
 
 Assuming ``conda`` is now installed,  we need to install 
 a number of other packages, via the ``conda install`` command. 
@@ -45,13 +44,12 @@ Fire up ``cmd.exe`` and install all the packages via::
 	conda install python=2.7 pip nose numpy scipy netcdf4 matplotlib gdal
 
 
-GCC compiler
--------------
+### GCC compiler
 
 We need a gcc compiler with openmp support to install ``anuga``. 
 
 We suggest that you download and install the version of 
-MinGW provided by [http://tdm-gcc.tdragon.net/ TDM-GCC].
+MinGW provided by [TDM-GCC](http://tdm-gcc.tdragon.net/).
 Mark the ``openmp`` and ``gfortran`` options in the 
 "Choose Components" part of the installation. 
 
@@ -62,10 +60,8 @@ to your home directory ``C:\Users\yourName`` with the contents::
 	[build]
 	compiler=mingw32
 
-
-
 Git
-----
+---
 
 Our preferred method of installing ``anuga`` and updating is to 
 use ``git`` (Though you can use subverson or download a zipped file). 
@@ -74,7 +70,7 @@ To install git use
 the `windows download link <http://git-scm.com/download/win>`_
 
 Manually install dependencies
---------------------------------
+-----------------------------
 
 It is possible to install the required environment manually. 
 You would need to install ``Mingw`` to provide a compiler, 
@@ -84,7 +80,7 @@ from a site like http://www.lfd.uci.edu/~gohlke/pythonlibs/.
 
 
 Download ANUGA
-----------------
+--------------
 
 You should now have all the dependencies installed. You should 
 fire up a new ``cmd.exe`` and install ``anuga``
@@ -93,7 +89,8 @@ You can just install the ``anuga`` library using ``pip``
 or download the full repo with example code and manual using ``git``. 
 
 pip install
-~~~~~~~~~~~~~
+
+
 
 If just want the latest released version of the package 
 then use ``pip`` via::
