@@ -63,7 +63,7 @@ directory ``C:\Users\yourName`` with the contents::
 	[build]
 	compiler=mingw32
 
-## Installing ANUGA
+# Installing ANUGA via pip
 
 
 You should now have all the dependencies installed. 
@@ -72,7 +72,7 @@ You should fire up a new ``cmd.exe`` and install ``anuga``
 You can just install the ``anuga`` library using ``pip`` 
 or download the full repo with example code and manual using ``git``. 
 
-### pip install
+## pip install
 
 If just want the latest released version of the package 
 then use ``pip`` via::
