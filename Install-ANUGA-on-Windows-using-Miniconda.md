@@ -15,8 +15,8 @@ of standard python packages such as ``numpy, scipy, matplotlib, netcdf4``.
 One way to install all the required packages is to use a distribution 
 like ``python_xy``, ``Anaconda`` and the related ``miniconda`` 
 environments. Also it should be possible to download the appropriate 
-pre-compiled packages from http://www.lfd.uci.edu/~gohlke/pythonlibs (
-see [[Install-ANUGA-on-Windows-using-Gohlke-Binaries]]
+pre-compiled packages such as the 
+see [[Gohlke Binaries|Install-ANUGA-on-Windows-using-Gohlke-Binaries]].
 
 This page describes how to use ``miniconda`` as it allows you to 
 only install the packages that are needed (so is a bit quicker). 
