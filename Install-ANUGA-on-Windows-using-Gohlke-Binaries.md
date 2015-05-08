@@ -5,7 +5,7 @@ This page describes installing ANUGA on Windows using Gohlke Binaries
 ``anuga`` is developed on Linux (Ubuntu) and hence the installation on Linux (Ubuntu) is more streamlined. But it is possible to install on windows. First you need to install the required ``python`` environment, then download the ``anuga`` source and then compile and test. The most time consuming part of the process is getting the ``python`` environment setup. 
 
 
-We use ``python`` as our programming environment together with a number of standard python packages such as ``numpy, scipy, matplotlib, netcdf4, gdal, nose``.  One way to install all the required packages is to use the standard python distribution an then install pre-compiled binaries from http://www.lfd.uci.edu/~gohlke/pythonlibs. 
+We use ``python`` as our programming environment together with a number of standard python packages such as ``numpy, scipy, matplotlib, netcdf4, gdal, nose``.  One way to install all the required packages is to use the standard python distribution and then install pre-compiled binaries from http://www.lfd.uci.edu/~gohlke/pythonlibs. 
  
 
 # Python
