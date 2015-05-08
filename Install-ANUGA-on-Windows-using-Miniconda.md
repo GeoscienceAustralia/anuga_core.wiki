@@ -23,7 +23,7 @@ only install the packages that are needed (so is a bit quicker).
 
 
 Miniconda
-~~~~~~~~~
+---------
 
 Download and run the `Miniconda <http://conda.pydata.org/miniconda.html>`_ installer.
 
@@ -35,7 +35,7 @@ so avoid that for the time being.
 You are most welcome to help track down the problems and provide a bug fix :-).
 
 Anuga python package dependencies
------------------------------------
+---------------------------------
 
 Assuming ``conda`` is now installed,  we need to install 
 a number of other packages, via the ``conda install`` command. 
