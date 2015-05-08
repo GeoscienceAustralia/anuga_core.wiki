@@ -77,7 +77,7 @@ python libraries for ``numpy, scipy, matplotlib, netcdf4``
 from a site like http://www.lfd.uci.edu/~gohlke/pythonlibs/.
 
 
-# Download ANUGA
+# Install ANUGA via pip
 
 You should now have all the dependencies installed. You should 
 fire up a new ``cmd.exe`` and install ``anuga``
@@ -98,7 +98,7 @@ If the install is successful, test the instal via::
         python -c "import anuga; anuga.test()"
 
 
-# Install via source
+# Install ANUGA via source
 
 First we need to get the anuga source code.
 
@@ -133,7 +133,7 @@ perhaps in your home directory.
 
 
 
-# Installing ANUGA
+## Install ANUGA
 
 You should now have an anuga_core directory.
 
