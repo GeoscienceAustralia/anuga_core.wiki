@@ -24,7 +24,7 @@ only install the packages that are needed (so is a bit quicker).
 ## Miniconda
 
 
-Download and run the `Miniconda <http://conda.pydata.org/miniconda.html>`_ installer.
+Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer.
 
 Be sure to choose the win32 ``python 2.7`` version. 
 This is the version for which we are developing. 
@@ -60,17 +60,15 @@ to your home directory ``C:\Users\yourName`` with the contents::
 	[build]
 	compiler=mingw32
 
-Git
----
+### Git
 
 Our preferred method of installing ``anuga`` and updating is to 
 use ``git`` (Though you can use subverson or download a zipped file). 
 
 To install git use 
-the `windows download link <http://git-scm.com/download/win>`_
+the [windows download link](http://git-scm.com/download/win)
 
-Manually install dependencies
------------------------------
+### Manually install dependencies
 
 It is possible to install the required environment manually. 
 You would need to install ``Mingw`` to provide a compiler, 
@@ -79,18 +77,15 @@ python libraries for ``numpy, scipy, matplotlib, netcdf4``
 from a site like http://www.lfd.uci.edu/~gohlke/pythonlibs/.
 
 
-Download ANUGA
---------------
+### Download ANUGA
 
 You should now have all the dependencies installed. You should 
 fire up a new ``cmd.exe`` and install ``anuga``
 
 You can just install the ``anuga`` library using ``pip`` 
-or download the full repo with example code and manual using ``git``. 
+or download the full repo with example code and manual using ``git``.:: 
 
-pip install
-
-
+        pip install
 
 If just want the latest released version of the package 
 then use ``pip`` via::
@@ -100,38 +95,33 @@ then use ``pip`` via::
 
 If the install is successful, test the instal via::
 
-python -c "import anuga; anuga.test()"
+        python -c "import anuga; anuga.test()"
 
 
-Install via source
-~~~~~~~~~~~~~~~~~~~~
+## Install via source
 
 First we need to get the anuga source code.
 
-Clone anuga via git
-~~~~~~~~~~~~~~~~~~~~
-
+### Clone anuga via git
 
 To obtain the anuga repo from  github use ``git clone`` i.e.::
 
 	git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
 
-Checkout anuga via svn
-~~~~~~~~~~~~~~~~~~~~~~~
+### Checkout anuga via svn
 
 You can also check out the anuga repository using subversion.
-I suggest installing [http://tortoisesvn.net/downloads.html 
-tortoise svn downloads] and then checking out the following svn repository.
+I suggest installing [tortoise svn downloads](http://tortoisesvn.net/downloads.html)
+and then checking out the following svn repository.
 When you installed ``tortoise svn`` it creates a few extra 
 menu items to your right click menu in the file manager. 
 Just choose "tortoise" checkout to download the code.:: 
 
-https://anuga.anu.edu.au/svn/anuga/trunk/anuga_core
+      https://anuga.anu.edu.au/svn/anuga/trunk/anuga_core
 
+### Zipped version
 
-Zipped version
-~~~~~~~~~~~~~~
 
 Finally a zipped version of the latest development version 
 of ``anuga`` is available from github at 
@@ -143,8 +133,7 @@ perhaps in your home directory.
 
 
 
-Installing ANUGA
-------------------
+## Installing ANUGA
 
 You should now have an anuga_core directory.
 
@@ -156,17 +145,16 @@ Fire up a cmd terminal, change to the ``anuga_core`` directory and run::
 
 Hopefully no errors.
 
-Run Unit tests
----------------
+# Run Unit tests
+
 
 From the anuga_core directory run the unit tests via::
 
-python runtests.py
+       python runtests.py
 
 
 
-Note
-~~~~~~
+### Note
 
 At present the Anaconda (conda) version of ``gdal`` is 
 missing the ``gdal`` data directory (presumably to save space). 
@@ -178,16 +166,15 @@ and point the ``GDAL_DATA`` environment variable to the
 data directory.
 
 
-Conclusion
-------------
+# Conclusion
+
 
 Hopefully all the unit tests pass. As this is bleeding edge 
 there are sometimes a small number of failures as this is a 
 work in progress. Have a look at the examples in the directory 
 ``anuga_core/examples`` and ``anuga_core/doc`` to see how to use anuga.
 
-Updating
-----------
+## Updating
 
 From time to time you should update your version of anuga. 
 This is fairly easy if you used subversion or git 
