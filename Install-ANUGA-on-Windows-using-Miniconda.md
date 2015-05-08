@@ -21,6 +21,7 @@ pre-compiled packages from http://www.lfd.uci.edu/~gohlke/pythonlibs.
 This page describes how to use ``miniconda`` as it allows you to 
 only install the packages that are needed (so is a bit quicker). 
 
+
 Miniconda
 ~~~~~~~~~~
 
