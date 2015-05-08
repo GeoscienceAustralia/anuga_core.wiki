@@ -7,7 +7,7 @@ then download the ``anuga`` source and then compile and test.
 The most time consuming part of the process is getting the ``python`` environment setup. 
 
 
-## Python
+# Python
 
 
 We use ``python`` as our programming environment together with a number 
@@ -21,7 +21,7 @@ This page describes how to use ``miniconda`` as it allows you to
 only install the packages that are needed (so is a bit quicker). 
 
 
-## Miniconda
+# Miniconda
 
 
 Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer.
@@ -33,7 +33,7 @@ At the moment ``anuga`` has memory problems with ``win64``
 so avoid that for the time being. 
 You are most welcome to help track down the problems and provide a bug fix :-).
 
-### Anuga python package dependencies
+## Anuga python package dependencies
 
 
 Assuming ``conda`` is now installed,  we need to install 
@@ -44,7 +44,7 @@ Fire up ``cmd.exe`` and install all the packages via::
 	conda install python=2.7 pip nose numpy scipy netcdf4 matplotlib gdal
 
 
-### GCC compiler
+# GCC compiler
 
 We need a gcc compiler with openmp support to install ``anuga``. 
 
@@ -60,7 +60,7 @@ to your home directory ``C:\Users\yourName`` with the contents::
 	[build]
 	compiler=mingw32
 
-### Git
+# Git
 
 Our preferred method of installing ``anuga`` and updating is to 
 use ``git`` (Though you can use subverson or download a zipped file). 
@@ -68,7 +68,7 @@ use ``git`` (Though you can use subverson or download a zipped file).
 To install git use 
 the [windows download link](http://git-scm.com/download/win)
 
-### Manually install dependencies
+# Manually install dependencies
 
 It is possible to install the required environment manually. 
 You would need to install ``Mingw`` to provide a compiler, 
@@ -77,7 +77,7 @@ python libraries for ``numpy, scipy, matplotlib, netcdf4``
 from a site like http://www.lfd.uci.edu/~gohlke/pythonlibs/.
 
 
-### Download ANUGA
+# Download ANUGA
 
 You should now have all the dependencies installed. You should 
 fire up a new ``cmd.exe`` and install ``anuga``
@@ -98,18 +98,18 @@ If the install is successful, test the instal via::
         python -c "import anuga; anuga.test()"
 
 
-## Install via source
+# Install via source
 
 First we need to get the anuga source code.
 
-### Clone anuga via git
+## Clone anuga via git
 
 To obtain the anuga repo from  github use ``git clone`` i.e.::
 
 	git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
 
-### Checkout anuga via svn
+## Checkout anuga via svn
 
 You can also check out the anuga repository using subversion.
 I suggest installing [tortoise svn downloads](http://tortoisesvn.net/downloads.html)
@@ -120,7 +120,7 @@ Just choose "tortoise" checkout to download the code.::
 
       https://anuga.anu.edu.au/svn/anuga/trunk/anuga_core
 
-### Zipped version
+## Zipped version
 
 
 Finally a zipped version of the latest development version 
@@ -133,7 +133,7 @@ perhaps in your home directory.
 
 
 
-## Installing ANUGA
+# Installing ANUGA
 
 You should now have an anuga_core directory.
 
