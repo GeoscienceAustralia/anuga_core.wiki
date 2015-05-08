@@ -1,5 +1,5 @@
 Introduction
-------------
+============
 
 ``anuga`` is developed on Linux (Ubuntu) and hence the installation on Linux (Ubuntu) 
 is more streamlined. But it is possible to install on windows. 
