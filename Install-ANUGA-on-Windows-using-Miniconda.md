@@ -6,21 +6,16 @@ First you need to install the required ``python`` environment,
 then download the ``anuga`` source and then compile and test. 
 The most time consuming part of the process is getting the ``python`` environment setup. 
 
-
-# Python
-
+This page describes how to use ``miniconda`` as it allows you to 
+only install the packages that are needed (so is a bit quicker). 
 
 We use ``python`` as our programming environment together with a number 
 of standard python packages such as ``numpy, scipy, matplotlib, netcdf4``.  
 One way to install all the required packages is to use a distribution 
 like ``python_xy``, ``Anaconda`` and the related ``miniconda`` 
-environments. Also it should be possible to download the appropriate 
-pre-compiled packages such as the 
-see [[Gohlke Binaries|Install-ANUGA-on-Windows-using-Gohlke-Binaries]].
-
-This page describes how to use ``miniconda`` as it allows you to 
-only install the packages that are needed (so is a bit quicker). 
-
+environments. Also it is possible to download the appropriate 
+pre-compiled packages using the
+[[Gohlke Binaries|Install-ANUGA-on-Windows-using-Gohlke-Binaries]].
 
 # Miniconda
 
