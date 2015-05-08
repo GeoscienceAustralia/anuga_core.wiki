@@ -23,7 +23,7 @@ only install the packages that are needed (so is a bit quicker).
 
 
 Miniconda
-~~~~~~~~~~
+~~~~~~~~~
 
 Download and run the `Miniconda <http://conda.pydata.org/miniconda.html>`_ installer.
 
