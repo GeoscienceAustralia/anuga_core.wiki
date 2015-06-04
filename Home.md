@@ -1,3 +1,7 @@
 Welcome to the anuga_core wiki!
 
-[Install_Ubuntu]
+[[Install on Ubuntu|https://github.com/GeoscienceAustralia/anuga_core/wiki/Install-ANUGA-on-Ubuntu]]
+
+[[Install on Windows using Gohlke Binaries|https://github.com/GeoscienceAustralia/anuga_core/wiki/Install-ANUGA-on-Windows-using-Gohlke-Binaries]]
+
+[[Install on Windows using Miniconda|https://github.com/GeoscienceAustralia/anuga_core/wiki/Install-ANUGA-on-Windows-using-Miniconda]]
