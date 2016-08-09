@@ -66,12 +66,20 @@ At the cmd line use pip to install each of the above packages in the following o
 
 
 
-## GCC compiler
-
+## GCC compiler installation
 
 We need a gcc compiler with openmp support to install ``anuga``. 
 
-We suggest that you download and install the version of MinGW provided by [[TDM-GCC|http://tdm-gcc.tdragon.net/]]. Be sure to mark the ``openmp`` and ``gfortran`` options in the "Choose Components" part of the TDM-GCC installation. 
+We suggest that you download and install the version of MinGW provided by [[TDM-GCC|http://tdm-gcc.tdragon.net/]]. 
+
+Select the ‘TDM-32’ bundle to download (this downloads as tdm-gcc-5.1.0-3.exe) and run
+Select the ‘create’ button
+Select the ‘Mingw/tdm(32bit)’ installation option
+Select the ‘C:\TDM-GCC-32’ (default) directory for installation
+Select the ‘sourceforge’ (default) mirror
+Click the ‘gcc’ component box to expand and tick the openmp and gfortran options.
+Leave all other component boxes ticked including in particular ‘add to path’.
+
 
 ### Setup distutils
 
@@ -82,16 +90,20 @@ directory ``C:\Users\yourName`` with the contents::
 	[build]
 	compiler=mingw32
 
-# Installing ANUGA via pip
+If multiple users will run Anuga on this PC – add to each users home directory.
+
+# Installing ANUGA
 
 
 You should now have all the dependencies installed. 
 You should fire up a new ``cmd.exe`` and install ``anuga``
 
+You can just install the released anuga library using pip or download the full development repo with example code and manual using git. 
+
 You can just install the ``anuga`` library using ``pip`` 
 or download the full repo with example code and manual using ``git``. 
 
-## pip install
+## pip install of latest released  version of Anuga
 
 If just want the latest released version of the package 
 then use ``pip`` via::
@@ -104,25 +116,21 @@ If the install is successful, test the install via::
 
 # Install current development version
 
+Our preferred method of obtaining the most current (development) version of anuga is to use git (Though you can use subversion or download a zipped file). 
 
-## Git
+First download from http://git-scm.com/download/win_ and then run the windows git installer 
+*	Accept default install directory c:\Program Files (x86)Git  
+*	Accept default components
+*	Accept default menu folder Git
+*	Accept default ‘Use Windows  Git from the Windows command prompt’
+*	Accept default  ‘Checkout Windows-style…’
+*	Chose ‘Use windows default console window’ (not default)  
+*	Accept default caching and credentials manager   
 
-Our preferred method of obtaining the most current version 
-of ``anuga`` is to use ``git`` (Though you can 
-use subverson or download a zipped file). 
+We then need to obtain (clone) the anuga source code using git clone
+From a new cmd window run the following command::
 
-Download and run the  `windows git installer <http://git-scm.com/download/win>`_
-
-## Clone anuga via git
-
-
-We need to obtain (clone) the anuga source code.
-
-To obtain the anuga repo from  github use ``git clone`` 
-i.e. from a new cmd line run the command::
-
-	git clone https://github.com/GeoscienceAustralia/anuga_core.git
-
+     git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
 ## Build and Install ANUGA
 
@@ -147,15 +155,15 @@ From the ``anuga_core`` directory run the unit tests via::
 # Conclusion
 
 
-Hopefully all the unit tests pass. As this is bleeding edge there 
+Hopefully, all the unit tests pass. As this is bleeding edge there 
 are sometimes a small number of failures as this is a work in progress. 
 Have a look at the ``examples`` in the 
 directory ``anuga_core/examples`` (along with the user 
 manual in ``anuga_core/doc``) to see how to use anuga.
 
-## Updating
+## Updating ANUGA
 
-From time to time you should update your version of anuga. 
+From time to time, you should update your version of anuga. 
 This is fairly easy if you used subversion or git to obtain 
 the source. You will then just need to ``pull`` (with git) 
 or ``update`` (with subversion). 
