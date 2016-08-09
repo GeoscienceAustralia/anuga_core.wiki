@@ -24,7 +24,7 @@ In the instructions that follow, example file download names are presented as cu
 
 * Then select install on your directory c:\python27\ (default setting)
 
-* Then select python – install all features on local hard drive (this ensures pip is installed and sets path to c:\python27 and c:\python27\scripts.
+* Then select python – install all features on local hard drive (this ensures pip is installed and sets path to c:\python27 and c:\python27\scripts).
 
 Unfortunately, the pip installed with Python 2.7.9 is a very old version 1.5.3 and is not compatible with some of the gohike binaries (numpy in particular).  To install an up to date version  of pip type into the command line::
 
@@ -32,30 +32,27 @@ pip install --upgrade pip
   
 this will upgrade pip to version 8.x.x as required for successful installation of the binaries.
 
-
-Be sure to choose the win32 ``python 2.7`` version. This is the version for which we are developing. 
-
 At the moment ``anuga`` has memory problems with ``win64`` so avoid that for the time being. 
 You are most welcome to help track down the problems and provide a bug fix :-).
 
-## Anuga python package dependencies
+## Python dependencies Installation
 
 
-We need to download a number of pre-compiled python packages. 
+We need to download a number of pre-compiled python packages to support operation of Anuga.  
 
-Download the following whl files:
+Download the following whl files (or later versions maintaining the ‘27’ python and ‘win 32’ version references:
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy download numpy‑1.9.2+mkl‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy download version numpy-1.11.1+mkl-cp27-cp27m-win32.whl (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy download scipy‑0.15.1‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy download version scipy-0.18.0-cp27-cp27m-win32.whl (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#netcdf4 download netCDF4‑1.1.7‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#netcdf4 download download version  netCDF4-1.2.4-cp27-cp27m win32.whl (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib download matplotlib‑1.4.3‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib download version matplotlib-1.5.2-cp27-cp27m-win32.whl (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal download GDAL‑1.11.2‑cp27‑none‑win32.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal download version GDAL-2.0.3-cp27-cp27m-win32.whl (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#nose download nose‑1.3.4‑py2‑none‑any.whl
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#nose download version nose-1.3.7-py2-none-any.whl (or later)
 
 From the directory where you have downloaded the whl files. At the ``cmd`` line::
 
@@ -65,6 +62,15 @@ From the directory where you have downloaded the whl files. At the ``cmd`` line:
 	pip install matplotlib‑1.4.3‑cp27‑none‑win32.whl
 	pip install GDAL‑1.11.2‑cp27‑none‑win32.whl
 	pip install nose‑1.3.4‑py2‑none‑any.whl
+
+At the cmd line use pip to install each of the above packages in the following order::
+
+pip install numpy 1.11.1+mkl cp27 cp27m win32.whl
+pip install scipy 0.18.0 cp27 cp27m win32.whl
+pip install netCDF4 1.2.4 cp27 cp27m win32.whl
+pip install matplotlib 1.5.2 cp27 none win32.whl
+pip install GDAL 2.0.3 cp27 cp27m win32.whl
+pip install nose 1.3.7 py2 none any.whl
 
 
 
