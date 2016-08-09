@@ -7,11 +7,31 @@ This page describes installing ANUGA on Windows using Gohlke Binaries
 
 We use ``python`` as our programming environment together with a number of standard python packages such as ``numpy, scipy, matplotlib, netcdf4, gdal, nose``.  One way to install all the required packages is to use the standard python distribution and then install pre-compiled binaries from http://www.lfd.uci.edu/~gohlke/pythonlibs. 
  
+In the instructions that follow, example file download names are presented as current in August 2016. As time passes these will be replaced by more up to date versions. Care is therefore needed in selecting appropriate versions. The versions that relate to Python 2.7 and Windows 32 should be the selected versions.
 
-# Python
+### Before Starting:
 
-Download and run the [[Python 2.7|https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi]] installer.
-(allow python.exe to be added to the path in the installation options) 
+* Make sure you are logged on as administrator! (not just a member of the administrator's group as there seems to be differences in permissions between these users  in Windows 10)
+
+* Make sure python, python's dependences and the gcc (mingw) compiler have all been de-installed and their files all removed before starting an installation (or reinstallation).
+
+
+# Python Installation
+
+* Download and run the [[Python 2.7|https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi]] installer (eg python-2.7.9.msi) 
+
+* Select Install for all users on the computer(unless it really is a one user installation)(Default setting)
+
+* Then select install on your directory c:\python27\ (default setting)
+
+* Then select python – install all features on local hard drive (this ensures pip is installed and sets path to c:\python27 and c:\python27\scripts.
+
+Unfortunately, the pip installed with Python 2.7.9 is a very old version 1.5.3 and is not compatible with some of the gohike binaries (numpy in particular).  To install an up to date version  of pip type into the command line::
+
+pip install --upgrade pip 
+  
+this will upgrade pip to version 8.x.x as required for successful installation of the binaries.
+
 
 Be sure to choose the win32 ``python 2.7`` version. This is the version for which we are developing. 
 
