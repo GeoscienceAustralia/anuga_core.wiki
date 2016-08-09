@@ -38,7 +38,7 @@ You are most welcome to help track down the problems and provide a bug fix :-).
 ## Python dependencies Installation
 
 
-We need to download a number of pre-compiled python packages to support operation of Anuga.  
+We need to download a number of pre-compiled python packages to support the operation of Anuga.  
 
 Download the following whl files (or later versions maintaining the ‘27’ python and ‘win 32’ version references:
 
