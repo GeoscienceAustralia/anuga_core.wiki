@@ -98,25 +98,13 @@ If multiple users will run Anuga on this PC – add to each users home directory
 You should now have all the dependencies installed. 
 You should fire up a new ``cmd.exe`` and install ``anuga``
 
-You can just install the released anuga library using pip or download the full development repo with example code and manual using git. 
 
-You can just install the ``anuga`` library using ``pip`` 
-or download the full repo with example code and manual using ``git``. 
 
-## pip install of latest released  version of Anuga
+## Install current development version
 
-If just want the latest released version of the package 
-then use ``pip`` via::
+Our preferred method of obtaining the most current (development) version of anuga is to use git (Though you can use subversion or download a zipped file). This will download the full repo with example code and manual using ``git``. 
 
-	pip install anuga
-
-If the install is successful, test the install via::
-
-	python -c "import anuga; anuga.test()"
-
-# Install current development version
-
-Our preferred method of obtaining the most current (development) version of anuga is to use git (Though you can use subversion or download a zipped file). 
+### Obtain git
 
 First download from http://git-scm.com/download/win_ and then run the windows git installer 
 *	Accept default install directory c:\Program Files (x86)Git  
@@ -132,8 +120,8 @@ From a new cmd window run the following command::
 
      git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
-## Build and Install ANUGA
 
+### Build and Install ANUGA
 
 You should now have an ``anuga_core`` directory.
 
@@ -144,13 +132,26 @@ Change to the ``anuga_core`` directory and run::
 
 Hopefully no errors.
 
-## Run Unit tests
 
+### Run Unit tests
 
 From the ``anuga_core`` directory run the unit tests via::
 
 	python runtests.py
 
+
+## pip install of latest _released_  version of Anuga
+
+You can just install the **released** anuga library using pip. 
+
+If just want the latest released version of the package 
+then use ``pip`` via::
+
+	pip install anuga
+
+If the install is successful, test the install via::
+
+	python -c "import anuga; anuga.test()"
 
 # Conclusion
 
