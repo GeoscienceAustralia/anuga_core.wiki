@@ -106,7 +106,8 @@ Our preferred method of obtaining the most current (development) version of anug
 
 ### Obtain git
 
-First download from http://git-scm.com/download/win_ and then run the windows git installer 
+First download ``git`` from http://git-scm.com/download/win_ and then run the windows git installer 
+
 *	Accept default install directory c:\Program Files (x86)Git  
 *	Accept default components
 *	Accept default menu folder Git
