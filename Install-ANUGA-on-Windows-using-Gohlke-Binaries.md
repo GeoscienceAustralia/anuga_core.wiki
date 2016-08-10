@@ -141,12 +141,14 @@ From the ``anuga_core`` directory run the unit tests via::
 	python runtests.py
 
 
-## pip install of latest _released_  version of Anuga
+# Alternative pip install of latest _released_  version of ``Anuga``
 
-You can just install the **released** anuga library using pip. 
+An alternative to installing the current development version of the code is to use ``pip`` to
+install the **released** version of ``anuga``. The current (as of 10 Aug 2016) version is 2.0.  
 
-If just want the latest released version of the package 
-then use ``pip`` via::
+ONLY DO THIS IF YOU HAVE NOT INSTALLED THE DEVELOPMENT VERSION OF ANUGA.
+
+Use  ``pip`` via::
 
 	pip install anuga
 
