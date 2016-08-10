@@ -28,7 +28,7 @@ In the instructions that follow, example file download names are presented as cu
 
 Unfortunately, the pip installed with Python 2.7.9 is a very old version 1.5.3 and is not compatible with some of the gohike binaries (numpy in particular).  To install an up to date version  of pip type into the command line::
 
-pip install --upgrade pip 
+     pip install --upgrade pip 
   
 this will upgrade pip to version 8.x.x as required for successful installation of the binaries.
 
