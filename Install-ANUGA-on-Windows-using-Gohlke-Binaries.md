@@ -60,7 +60,7 @@ At the cmd line use pip to install each of the above packages in the following o
         pip install numpy-1.11.1+mkl-cp27-cp27m-win32.whl
         pip install scipy-0.18.0-cp27-cp27m-win32.whl
         pip install netCDF4-1.2.4 cp27 cp27m win32.whl
-        pip install matplotlib-1.5.2-cp27-none-win32.whl
+        pip install matplotlib-1.5.2-cp27-cp27m-win32.whl
         pip install GDAL-2.0.3-cp27-cp27m-win32.whl
         pip install nose-1.3.7-py2-none-any.whl
 
