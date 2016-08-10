@@ -42,27 +42,27 @@ We need to download a number of pre-compiled python packages to support the oper
 
 Download the following whl files (or later versions maintaining the ‘27’ python and ‘win 32’ version references:
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy download version numpy-1.11.1+mkl-cp27-cp27m-win32.whl (or later)
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy download version ``numpy-1.11.1+mkl-cp27-cp27m-win32.whl`` (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy download version scipy-0.18.0-cp27-cp27m-win32.whl (or later)
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy download version ``scipy-0.18.0-cp27-cp27m-win32.whl`` (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#netcdf4 download download version  netCDF4-1.2.4-cp27-cp27m win32.whl (or later)
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#netcdf4 download download version  ``netCDF4-1.2.4-cp27-cp27m win32.whl`` (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib download version matplotlib-1.5.2-cp27-cp27m-win32.whl (or later)
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib download version ``matplotlib-1.5.2-cp27-cp27m-win32.whl`` (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal download version GDAL-2.0.3-cp27-cp27m-win32.whl (or later)
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal download version ``GDAL-2.0.3-cp27-cp27m-win32.whl`` (or later)
 
-  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#nose download version nose-1.3.7-py2-none-any.whl (or later)
+  * From http://www.lfd.uci.edu/~gohlke/pythonlibs/#nose download version ``nose-1.3.7-py2-none-any.whl`` (or later)
 
 From the directory where you have downloaded the whl files. 
 At the cmd line use pip to install each of the above packages in the following order::
 
-        pip install numpy 1.11.1+mkl cp27 cp27m win32.whl
-        pip install scipy 0.18.0 cp27 cp27m win32.whl
-        pip install netCDF4 1.2.4 cp27 cp27m win32.whl
-        pip install matplotlib 1.5.2 cp27 none win32.whl
-        pip install GDAL 2.0.3 cp27 cp27m win32.whl
-        pip install nose 1.3.7 py2 none any.whl
+        pip install numpy-1.11.1+mkl-cp27-cp27m-win32.whl
+        pip install scipy-0.18.0-cp27-cp27m-win32.whl
+        pip install netCDF4-1.2.4 cp27 cp27m win32.whl
+        pip install matplotlib-1.5.2-cp27-none-win32.whl
+        pip install GDAL-2.0.3-cp27-cp27m-win32.whl
+        pip install nose-1.3.7-py2-none-any.whl
 
 
 
