@@ -14,7 +14,11 @@ Use ``apt-get`` to install ``git`` via::
 
 	sudo apt-get install git
 
-Now from your home directory, use ``git`` to download the anuga source via::
+Change to your home directory::
+ 
+        cd 
+
+And then use ``git`` to download the anuga source via::
 
 	git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
