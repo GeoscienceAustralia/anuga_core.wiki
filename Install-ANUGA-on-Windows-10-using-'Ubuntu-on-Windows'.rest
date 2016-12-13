@@ -89,3 +89,12 @@ and check the unit tests via::
 	python runtests.py
 
 
+Helpful hints
+------------- 
+
+1: You should be able to access your windows ``C:\`` at ``/mnt/c`` in the bash shell. To check this type ``ls -al /mnt/c`` at the bash prompt.
+
+
+2: If you're going to use this Ubuntu environment for other tasks, you may want to install ANUGA into a virtual environment, to keep things clean. See https://virtualenv.pypa.io/en/stable/ for more details.
+
+
