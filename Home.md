@@ -6,3 +6,4 @@ Welcome to the anuga_core wiki!
 
 [[Install on Windows using Miniconda|https://github.com/GeoscienceAustralia/anuga_core/wiki/Install-ANUGA-on-Windows-using-Miniconda]]
 
+[[Install on Windows 10 using 'Ubuntu on Windows'|https://github.com/GeoscienceAustralia/anuga_core/wiki/Install-ANUGA-on-Windows-using-Miniconda]]
