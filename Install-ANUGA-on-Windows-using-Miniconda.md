@@ -23,7 +23,9 @@ pre-compiled packages using the
 Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer.
 
 Choose either the win64 or the win32 ``python 2.7`` version. 
-Python 2.7 is the version for which we are developing. 
+Python 2.7 is the version for which we are developing.
+
+To ensure the path is set correctly, you should run the ``activate.bat`` script. it lives in the ``miniconda\scripts`` directory. Indeed I have setup a shortcut on the desktop to run this batch script. 
 
 ## Anuga python package dependencies
 
