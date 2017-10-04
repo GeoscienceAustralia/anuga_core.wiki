@@ -17,6 +17,8 @@ environments. Also it is possible to download the appropriate
 pre-compiled packages using the
 [[Gohlke Binaries|Install-ANUGA-on-Windows-using-Gohlke-Binaries]].
 
+But our preferred option is now Miniconda.
+
 # Miniconda
 
 
@@ -25,7 +27,7 @@ Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) install
 Choose either the win64 or the win32 ``python 2.7`` version. 
 Python 2.7 is the version for which we are developing.
 
-To ensure the path is set correctly, you should run the ``activate.bat`` script. it lives in the ``miniconda\scripts`` directory. Indeed I have setup a shortcut on the desktop to run this batch script. 
+To ensure the path is set correctly, you should run the ``activate.bat`` script. It lives in the ``miniconda\scripts`` directory. You will have to run this script every time you open up the command line to run ``anuga``. Indeed I have setup a shortcut on the desktop to open a the command line and run this batch script.
 
 ## Anuga python package dependencies
 
