@@ -35,7 +35,7 @@ To ensure the path is set correctly, you should run the ``activate.bat`` script.
 Assuming ``conda`` is now installed,  we need to install 
 a number of other packages, via the ``conda install`` command. 
 
-Fire up ``cmd.exe`` and install all the packages via::
+Fire up ``cmd.exe`` and run the ``activate.bat`` script. Now install all the packages via::
 
 	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal mingwpy
 
@@ -53,7 +53,7 @@ To obtain the anuga repo from  github use ``git clone`` i.e.::
 You should now have an anuga_core directory.
 
 Now go to the directory anuga_core and build and install anuga.
-Fire up a cmd terminal, change to the ``anuga_core`` directory and run::
+From the cmd terminal, change to the ``anuga_core`` directory and run::
 
        python setup.py build --compiler=mingw32
        python setup.py install --skip-build 
@@ -68,13 +68,7 @@ From the anuga_core directory run the unit tests via::
 
        python test_all.py
 
-
-
-
-
-
 # Conclusion
-
 
 Hopefully all the unit tests pass. As this is bleeding edge 
 there are sometimes a small number of failures as this is a 
@@ -85,7 +79,7 @@ work in progress. Have a look at the examples in the directory
 
 From time to time you should update your version of anuga. 
 
-Fire up ``cmd.exe``, 
+Fire up ``cmd.exe`` and run ``activate.bat``, 
 change into the ``anuga_core`` directory and run::
 
 	git pull
