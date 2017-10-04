@@ -29,7 +29,7 @@ Python 2.7 is the version for which we are developing.
 
 To ensure the path is set correctly, you should run the ``activate.bat`` script. It lives in the ``miniconda\scripts`` directory. The ``miniconda`` directory should be located in your home directory. 
 
-You will have to run ``activate.bat`` script every time you open up the command line to run ``anuga``. Indeed I have setup a shortcut on the desktop to open the ``cmd.exe`` and run this batch script.
+You will have to run the ``activate.bat`` script every time you open up the command line to run ``anuga``. I have setup a shortcut on the desktop to open the ``cmd.exe`` and run this batch script.
 
 ## Anuga python package dependencies
 
