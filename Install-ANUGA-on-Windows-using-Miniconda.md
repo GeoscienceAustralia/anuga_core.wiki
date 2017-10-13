@@ -37,7 +37,7 @@ You will have to run the ``activate.bat`` script every time you open up the comm
 Assuming ``conda`` is now installed,  we need to install 
 a number of other packages, via the ``conda install`` command. 
 
-Fire up ``cmd.exe`` and run the ``activate.bat`` script. Now install all the packages via::
+Fire up ``cmd.exe`` and run the ``activate.bat`` script. Now install all the packages via
 
 	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal mingwpy
 
@@ -46,7 +46,7 @@ Fire up ``cmd.exe`` and run the ``activate.bat`` script. Now install all the pac
 Our preferred method of installing ``anuga`` and updating is to 
 use ``git`` (Though you can use subverson or download a zipped file). 
 
-To obtain the anuga repo from  github use ``git clone`` i.e.::
+To obtain the anuga repo from  github use ``git clone`` i.e.
 
         git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
@@ -55,7 +55,7 @@ To obtain the anuga repo from  github use ``git clone`` i.e.::
 You should now have an anuga_core directory.
 
 Now go to the directory anuga_core and build and install anuga.
-From the cmd terminal, change to the ``anuga_core`` directory and run::
+From the cmd terminal, change to the ``anuga_core`` directory and run
 
        python setup.py build --compiler=mingw32
        python setup.py install --skip-build 
@@ -66,7 +66,7 @@ Hopefully no errors.
 # Run Unit tests
 
 
-From the anuga_core directory run the unit tests via::
+From the anuga_core directory run the unit tests via
 
        python test_all.py
 
@@ -82,7 +82,7 @@ work in progress. Have a look at the examples in the directory
 From time to time you should update your version of anuga. 
 
 Fire up ``cmd.exe`` and run ``activate.bat``, 
-change into the ``anuga_core`` directory and run::
+change into the ``anuga_core`` directory and run
 
 	git pull
 
