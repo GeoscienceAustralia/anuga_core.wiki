@@ -63,12 +63,17 @@ From the cmd terminal, change to the ``anuga_core`` directory and run
 
 Hopefully no errors.
 
+You can avoid adding the options `--compiler=mingw32` and `--skip-build` if you edit the file `setup.cfg` in the `anuga_core` directory and set the `build` option to `compiler=mingw32`. Then you can simply run 
+
+       python setup.py install
+
+
 # Run Unit tests
 
 
 From the anuga_core directory run the unit tests via
 
-       python test_all.py
+       python runtests.py
 
 # Conclusion
 
@@ -92,4 +97,11 @@ Then  re-install the latest version of the code and check the unit tests via::
        python setup.py clean
        python setup.py build --compiler=mingw32
        python setup.py install --skip-build 
-       python test_all.py
+       python runtests.py
+
+or simply
+
+       python setup.py install
+       python runtests.py
+
+if you have changed the file `setup.cfg` to use the compiler `mingw32` for building `anuga`.
