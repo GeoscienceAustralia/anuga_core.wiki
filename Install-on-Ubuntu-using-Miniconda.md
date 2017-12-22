@@ -15,19 +15,19 @@ Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) install
 Choose either the ``python 2.7`` version. 
 Python 2.7 is the version for which we are developing.
 
-To ensure the path is set correctly, you should run the ``activate.sh`` script. It lives in the ``miniconda\scripts`` directory. The ``miniconda`` directory should be located in your home directory. 
+To ensure the path is set correctly, you should run the ``activate`` script. It lives in the ``miniconda2/bin`` directory. The ``miniconda2`` directory should be located in your home directory. 
 
-You will have to run the ``activate.bat`` script every time you open up the command line to run ``anuga``. I have setup a shortcut on the desktop to open the ``cmd.exe`` and run this batch script.
+You will have to run the ``activate`` script every time you open up a terminal to run ``anuga``. I suggest adding the command ``source ~/miniconda2/bin/activate`` to your ``.bashrc`` file. 
 
 ## Anuga python package dependencies
 
 
-Assuming ``conda`` is now installed,  we need to install 
+Assuming ``conda`` is now installed and activated, we need to install 
 a number of other packages, via the ``conda install`` command. 
 
-Fire up ``cmd.exe`` and run the ``activate.bat`` script. Now install all the packages via
+Now install all the packages via
 
-	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal mingwpy
+	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal
 
 ## Clone anuga via git
 
@@ -43,17 +43,12 @@ To obtain the anuga repo from  github use ``git clone`` i.e.
 You should now have an anuga_core directory.
 
 Now go to the directory anuga_core and build and install anuga.
-From the cmd terminal, change to the ``anuga_core`` directory and run
+From the terminal, change to the ``anuga_core`` directory and run
 
-       python setup.py build --compiler=mingw32
-       python setup.py install --skip-build 
+       python setup.py install
 
 
 Hopefully no errors.
-
-You can avoid adding the options `--compiler=mingw32` and `--skip-build` if you edit the file `setup.cfg` in the `anuga_core` directory and set the `build` option to `compiler=mingw32`. Then you can simply run 
-
-       python setup.py install
 
 
 # Run Unit tests
@@ -82,14 +77,6 @@ change into the ``anuga_core`` directory and run
 
 Then  re-install the latest version of the code and check the unit tests via::
        
-       python setup.py clean
-       python setup.py build --compiler=mingw32
-       python setup.py install --skip-build 
-       python runtests.py
-
-or simply
-
        python setup.py install
        python runtests.py
 
-if you have changed the file `setup.cfg` to use the compiler `mingw32` for building `anuga`.
