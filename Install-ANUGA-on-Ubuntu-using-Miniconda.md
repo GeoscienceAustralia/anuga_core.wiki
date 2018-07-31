@@ -12,7 +12,7 @@ But our preferred option is now Miniconda.
 
 Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer.
 
-Choose either the ``python 2.7`` version. 
+Choose either the 32 bit or the 64 bit ``python 2.7`` version. 
 Python 2.7 is the version for which we are developing.
 
 To ensure the path is set correctly, you should run the ``activate`` script. It lives in the ``miniconda2/bin`` directory. The ``miniconda2`` directory should be located in your home directory. 
