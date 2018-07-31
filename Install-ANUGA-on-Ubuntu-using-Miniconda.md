@@ -69,7 +69,7 @@ work in progress. Have a look at the examples in the directory
 
 From time to time you should update your version of anuga. 
 
-Fire up ``cmd.exe`` and run ``activate.bat``, 
+Fire up a command line and run ``source ~/miniconda2/bin/activate``, 
 change into the ``anuga_core`` directory and run
 
 	git pull
