@@ -27,7 +27,7 @@ a number of other packages, via the ``conda install`` command.
 
 Now install all the packages via
 
-	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal
+	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill
 
 ## Clone anuga via git
 
