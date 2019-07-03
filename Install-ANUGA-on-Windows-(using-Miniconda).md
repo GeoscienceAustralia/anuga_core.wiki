@@ -38,7 +38,7 @@ You will have to run the ``activate.bat`` script every time you open up the comm
 Assuming ``conda`` is now installed,  we need to install 
 a number of other packages, via the ``conda install`` command. 
 
-Fire up ``miniconda`` command window. Now install all the packages via
+Fire up the ``miniconda`` command window and install all the packages via
 
 	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill m2w64-toolchain libpython
 
