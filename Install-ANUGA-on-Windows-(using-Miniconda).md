@@ -56,7 +56,7 @@ To obtain the anuga repo from  github use ``git clone`` i.e.
 You should now have an anuga_core directory.
 
 Now go to the directory anuga_core and build and install anuga.
-From the ``conda`` command window, change to the ``anuga_core`` directory and run
+From the ``miniconda`` command window, change to the ``anuga_core`` directory and run
     
        cd anuga_core
        python setup.py install 
@@ -89,7 +89,7 @@ Also check out our [online notebooks.](https://github.com/stoiver/anuga-clinic-2
 
 From time to time you should update your version of anuga. 
 
-Fire up the ``conda`` command window, 
+Fire up the ``miniconda`` command window, 
 change into the ``anuga_core`` directory and run
 
 	git pull
