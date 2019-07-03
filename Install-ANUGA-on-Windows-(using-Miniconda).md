@@ -94,7 +94,6 @@ change into the ``anuga_core`` directory and run
 
 	git pull
 
-
 Then  re-install the latest version of the code and check the unit tests via::
        
        python setup.py clean
