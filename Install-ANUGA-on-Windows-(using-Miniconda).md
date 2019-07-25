@@ -29,18 +29,29 @@ Python 2.7 is the version for which we are developing.
 
 The ``miniconda`` installation should create a shortcut which will provide a command window with ``conda`` activated.
 
-Alternatively you will need to fire up your own command window and run the  ``activate.bat`` script. The script lives in the ``miniconda\scripts`` directory. The ``miniconda`` directory should be located in your home directory. 
+Alternatively you will need to fire up your own command window and run the  ``activate.bat`` script. The script lives in the ``miniconda\Scripts`` directory. The ``miniconda`` directory should be located in your home directory. 
 You will have to run the ``activate.bat`` script every time you open up the command line to run ``anuga``. 
+
+I also suggest you run ``conda init`` to setup the correct paths for ``conda``. 
 
 ## Anuga python package dependencies
 
 
-Assuming ``conda`` is now installed,  we need to install 
-a number of other packages, via the ``conda install`` command. 
+Assuming ``conda`` is now installed,  we need to create an environment for ``anuga`` and install 
+a number of other packages, via the ``conda create`` command. 
 
 Fire up the ``miniconda`` command window and install all the packages via
 
-	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill m2w64-toolchain libpython
+	conda  create -n anuga python=2.7.13 gdal=2.2.2 git nose numpy scipy netcdf4 matplotlib dill libpython msys2::m2w64-toolchain
+
+Here we have specified an old version of ``python 2.7``  and ``gdal``. This has to do with the annoyance that on windows python 2.7 is compiled by a very old version of the MSVC compiler which is now incompatible with the latest version of ``gdal``. Suffice to say we will need to move to ``python 3.x`` soon!
+
+
+Now activate the new ``anuga`` environment:
+
+       conda activate anuga
+
+Your command prompt should now have a ``(anuga)`` prefix. 
 
 ## Clone anuga via git
 
@@ -75,7 +86,6 @@ Hopefully all the unit tests pass. As this is bleeding edge
 there are sometimes a small number of failures as this is a 
 work in progress. 
 
-(At the moment (03/07/2019) there is a problem with the 64 bit installation. The ``conda`` package ``gdal`` has problems which leads to 13 errors associated with ``plot_utils`` functions. All other functions are working.) 
 
 ## Where to Now
 
