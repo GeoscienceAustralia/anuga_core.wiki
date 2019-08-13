@@ -22,12 +22,16 @@ You will have to run the ``activate`` script every time you open up a terminal t
 ## Anuga python package dependencies
 
 
-Assuming ``conda`` is now installed and activated, we need to install 
-a number of other packages, via the ``conda install`` command. 
+Assuming ``conda`` is now installed and activated, we can create a separate environment for ``anuga`` with the required packages, via the ``conda create`` command. 
 
 Now install all the packages via
 
-	conda install -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill
+	conda create -n anuga -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill
+
+and then activate this new environment
+
+        conda activate anuga
+
 
 ## Clone anuga via git
 
