@@ -55,9 +55,7 @@ To obtain the anuga repo from  github use ``git clone`` i.e.
 
 You need to compile the c extensions in ANUGA. In Ubuntu you would install compiler as follows
 
-sudo apt install gcc
-sudo apt install g++
-
+        sudo apt install gcc g++
 
 ## Install ANUGA
 
