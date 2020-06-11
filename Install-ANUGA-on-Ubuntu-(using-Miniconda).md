@@ -51,6 +51,12 @@ To obtain the anuga repo from  github use ``git clone`` i.e.
 
         git clone https://github.com/GeoscienceAustralia/anuga_core.git
 
+## Install a c compiler
+
+You need to compile the c extensions in ANUGA. In Ubuntu you would install compiler as follows
+
+sudo apt install gcc
+
 ## Install ANUGA
 
 You should now have an anuga_core directory.
