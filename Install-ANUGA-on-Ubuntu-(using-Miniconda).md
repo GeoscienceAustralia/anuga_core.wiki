@@ -98,3 +98,12 @@ Then  re-install the latest version of the code and check the unit tests via::
 
 The setup procedure is slightly different if you are actively developing the source code. To setup the command is
        python setup.py develop
+
+and set the path to your working directory (e.g. in your .bashrc) 
+       PYTHONPATH = <Your installation directory>/anuga_core
+
+If you are concerned with cross version development, it can be handy to run the tests as follows
+
+       conda activate anuga38; python setup.py develop; python runtests.py
+       conda activate anuga27; python setup.py develop; python runtests.py
+
