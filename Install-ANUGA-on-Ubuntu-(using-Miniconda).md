@@ -13,7 +13,7 @@ But our preferred option is now Miniconda.
 Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer.
 
 Choose either the 32 bit or the 64 bit ``python 2.7`` version. 
-Python 2.7 is the version for which we are developing.
+Python 2.7 is the version for which we are developing but we are actively moving to Python 3.x as well.
 
 To ensure the path is set correctly, you should run the ``activate`` script. It lives in the ``miniconda2/bin`` directory. The ``miniconda2`` directory should be located in your home directory. 
 
@@ -26,12 +26,18 @@ Assuming ``conda`` is now installed and activated, we can create a separate envi
 
 Now install all the packages via
 
-	conda create -n anuga -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill
+	conda create -n anuga27 -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill cython future openmp mpi4py
+
+and 
+        conda create -n anuga38 -c conda-forge python=3.8.2 git pip nose numpy scipy netcdf4 matplotlib gdal dill cython future openmp mpi4py
+
 
 and then activate this new environment
 
-        conda activate anuga
-
+        conda activate anuga27
+or 
+        conda activate anuga38 
+        
 
 ## Clone anuga via git
 
@@ -62,6 +68,9 @@ From the anuga_core directory run the unit tests via
 
        python runtests.py
 
+And also run the validation tests
+       python run_validations.py
+
 # Conclusion
 
 Hopefully all the unit tests pass. As this is bleeding edge 
@@ -83,4 +92,9 @@ Then  re-install the latest version of the code and check the unit tests via::
        
        python setup.py install
        python runtests.py
+       python run_validations.py
 
+## Installing as a developer
+
+The setup procedure is slightly different if you are actively developing the source code. To setup the command is
+       python setup.py develop
