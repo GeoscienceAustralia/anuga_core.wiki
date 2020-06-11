@@ -103,7 +103,7 @@ The setup procedure is slightly different if you are actively developing the sou
        python setup.py develop
 
 and set the path to your working directory (e.g. in your .bashrc) 
-       PYTHONPATH = <Your installation directory>/anuga_core
+       PYTHONPATH = "Your installation directory"/anuga_core
 
 If you are concerned with cross version development, it can be handy to run the tests as follows
 
