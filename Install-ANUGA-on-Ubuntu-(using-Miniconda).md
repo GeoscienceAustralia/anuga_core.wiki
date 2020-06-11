@@ -29,6 +29,7 @@ Now install all the packages via
 	conda create -n anuga27 -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill cython future openmp mpi4py
 
 and 
+
         conda create -n anuga38 -c conda-forge python=3.8.2 git pip nose numpy scipy netcdf4 matplotlib gdal dill cython future openmp mpi4py
 
 
@@ -36,6 +37,7 @@ and then activate this new environment
 
         conda activate anuga27
 or 
+
         conda activate anuga38 
         
 
