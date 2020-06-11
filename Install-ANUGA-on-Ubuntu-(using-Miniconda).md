@@ -19,7 +19,7 @@ To ensure the path is set correctly, you should run the ``activate`` script. It 
 
 You will have to run the ``activate`` script every time you open up a terminal to run ``anuga``. I suggest adding the command ``source ~/miniconda2/bin/activate`` to your ``.bashrc`` file. 
 
-## Anuga python package dependencies
+## ANUGA python package dependencies
 
 
 Assuming ``conda`` is now installed and activated, we can create a separate environment for ``anuga`` with the required packages, via the ``conda create`` command. 
@@ -42,7 +42,7 @@ or
         conda activate anuga38 
         
 
-## Clone anuga via git
+## Clone ANUGA via git
 
 Our preferred method of installing ``anuga`` and updating is to 
 use ``git`` (Though you can use subverson or download a zipped file). 
