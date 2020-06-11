@@ -26,7 +26,7 @@ Assuming ``conda`` is now installed and activated, we can create a separate envi
 
 Now install all the packages via
 
-	conda create -n anuga27 -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill cython future openmp mpi4py
+        conda create -n anuga27 -c conda-forge python=2.7 git pip nose numpy scipy netcdf4 matplotlib gdal dill cython future openmp mpi4py
 
 and 
 
@@ -36,6 +36,7 @@ and
 and then activate this new environment
 
         conda activate anuga27
+
 or 
 
         conda activate anuga38 
