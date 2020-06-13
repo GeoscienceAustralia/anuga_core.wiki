@@ -12,7 +12,7 @@ Python 2.7 is the version for which we are developing but we are actively moving
 # Miniconda
 
 Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer. 
-Choose either the 64 bit ``python 2.7`` or ``python 3.8`` version - both will work. 
+Choose the 64 bit ``python 3.8`` version. 
 
 On Ubuntu this would be a command like
 
@@ -21,10 +21,9 @@ On Ubuntu this would be a command like
 If it asks for whether you wish the installer to initialize Miniconda3 by running conda init? Say Yes
 
 
+To ensure the path is set correctly, you should run the ``activate`` script. It lives in the ``miniconda3/bin`` directory. The ``miniconda3`` directory should be located in your home directory. 
 
-To ensure the path is set correctly, you should run the ``activate`` script. It lives in the ``miniconda2/bin`` directory. The ``miniconda2`` directory should be located in your home directory. 
-
-You will have to run the ``activate`` script every time you open up a terminal to run ``anuga``. I suggest adding the command ``source ~/miniconda2/bin/activate`` to your ``.bashrc`` file. 
+You will have to run the ``activate`` script every time you open up a terminal to run ``anuga``. I suggest adding the command ``source ~/miniconda3/bin/activate`` to your ``.bashrc`` file. 
 
 ## ANUGA python package dependencies
 
