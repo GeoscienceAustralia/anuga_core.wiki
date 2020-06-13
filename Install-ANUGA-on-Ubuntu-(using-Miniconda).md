@@ -9,6 +9,8 @@ But our preferred option is now Miniconda.
 
 # Miniconda
 
+Choose either the 64 bit ``python 2.7`` or ``python 3.8`` version - both will work. 
+Python 2.7 is the version for which we are developing but we are actively moving ANUGA to Python 3.x as well as support for Python 2.x ceased on 1st January 2020 (https://www.infoq.com/news/2019/09/python-2-end-of-life-approaching)
 
 Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer. On Ubuntu this would be a command like
 
@@ -16,8 +18,7 @@ Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) install
 
 If it asks for whether you wish the installer to initialize Miniconda3 by running conda init? Say Yes
 
-Choose either the 64 bit ``python 2.7`` or ``python 3.8`` version - both will work. 
-Python 2.7 is the version for which we are developing but we are actively moving ANUGA to Python 3.x as well as support for Python 2.x ceased on 1st January 2020 (https://www.infoq.com/news/2019/09/python-2-end-of-life-approaching)
+
 
 To ensure the path is set correctly, you should run the ``activate`` script. It lives in the ``miniconda2/bin`` directory. The ``miniconda2`` directory should be located in your home directory. 
 
