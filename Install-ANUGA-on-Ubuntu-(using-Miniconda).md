@@ -10,7 +10,11 @@ But our preferred option is now Miniconda.
 # Miniconda
 
 
-Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer.
+Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) installer. On Ubuntu this would be a command like
+
+        sh Miniconda3-latest-Linux-x86_64.sh
+
+If it asks for whether you wish the installer to initialize Miniconda3 by running conda init? Say Yes
 
 Choose either the 64 bit ``python 2.7`` or ``python 3.8`` version - both will work. 
 Python 2.7 is the version for which we are developing but we are actively moving ANUGA to Python 3.x as well as support for Python 2.x ceased on 1st January 2020 (https://www.infoq.com/news/2019/09/python-2-end-of-life-approaching)
