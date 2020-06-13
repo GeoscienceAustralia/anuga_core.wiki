@@ -119,6 +119,6 @@ and set the path to your working directory (e.g. in your .bashrc)
 
 If you are concerned with cross version development, it can be handy to run the tests as follows
 
-       conda activate anuga38; python setup.py develop; python runtests.py
-       conda activate anuga27; python setup.py develop; python runtests.py
+       conda activate anuga38; python setup.py develop; python runtests.py; conda deactivate
+       conda activate anuga27; python setup.py develop; python runtests.py; conda deactivate 
 
