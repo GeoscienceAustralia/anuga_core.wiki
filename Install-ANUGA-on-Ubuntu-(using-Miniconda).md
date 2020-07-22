@@ -112,6 +112,7 @@ Then  re-install the latest version of the code and check the unit tests via::
 ## Installing as a developer
 
 The setup procedure is slightly different if you are actively developing the source code. To setup the command is
+
        python setup.py develop
 
 and set the path to your working directory (e.g. in your .bashrc) 
